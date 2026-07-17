@@ -215,4 +215,5 @@ With more time, the following could be implemented:
 - Real-time updates using WebSockets
 - Role-based access control
 - Audit logging for all operations
+  Image of the website 
 <img width="1280" height="731" alt="image" src="https://github.com/user-attachments/assets/58443e95-04ff-4247-a0f0-37b0a8a57e4d" />
